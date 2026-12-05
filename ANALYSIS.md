@@ -1,33 +1,33 @@
 # Metric trader analysis
 
-Indexed cutoff: 2026-12-05T14:12:23.000Z. Networks: Ethereum, BNB Chain, Robinhood.
+Indexed cutoff: 2026-12-05T22:08:35.000Z. Networks: Ethereum, BNB Chain, Robinhood.
 All-time registry coverage: complete.
 
 | Window | Traders | Swaps | Estimated volume | Top 1% share | Top 10 share |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 24h | 24,731 | 195,805 | $390,785,325 | 74.70% | 20.40% |
-| 7d | 134,844 | 1,633,784 | $1,972,172,970 | 87.18% | 14.46% |
-| all | 493,102 | 8,869,647 | $12,889,296,540 | 87.72% | 10.12% |
+| 24h | 22,677 | 178,715 | $294,344,415 | 73.93% | 19.54% |
+| 7d | 134,146 | 1,631,293 | $1,987,660,540 | 87.16% | 14.63% |
+| all | 494,994 | 8,926,228 | $12,949,644,579 | 87.75% | 10.10% |
 
 ## Top addresses over 24 hours
 
 | Rank | Address | Estimated volume | Swaps | Transactions | Direct router | Favorite pool |
 | ---: | --- | ---: | ---: | ---: | ---: | --- |
-| 1 | [0xf6d7c5b12ad519b7dde5dd54b188066df80bc253](https://etherscan.io/address/0xf6d7c5b12ad519b7dde5dd54b188066df80bc253) | $23,921,383 | 117 | 70 | 0.0% | USDC/USDT |
-| 2 | [0x5d1c00b0c10d2a4cf4c0ecaf091ee6d4f4f70c4a](https://etherscan.io/address/0x5d1c00b0c10d2a4cf4c0ecaf091ee6d4f4f70c4a) | $10,048,733 | 81 | 71 | 0.0% | USDC/USDT |
-| 3 | [0x5c3593481cba011737e36ded62f1797c9f6afce1](https://etherscan.io/address/0x5c3593481cba011737e36ded62f1797c9f6afce1) | $8,122,122 | 148 | 118 | 71.6% | WETH/USDC |
-| 4 | [0xa1dc78095fa86d9ae2dc9207d4ddc670ec734361](https://etherscan.io/address/0xa1dc78095fa86d9ae2dc9207d4ddc670ec734361) | $8,119,270 | 89 | 79 | 0.0% | USDC/USDT |
-| 5 | [0x1d042c727d3f0b228a7438378e531773d1d8e353](https://etherscan.io/address/0x1d042c727d3f0b228a7438378e531773d1d8e353) | $6,373,591 | 118 | 96 | 0.0% | USDC/USDT |
-| 6 | [0x6d164ee84397bad84548975684b65b6f4db690a8](https://etherscan.io/address/0x6d164ee84397bad84548975684b65b6f4db690a8) | $6,083,347 | 144 | 70 | 0.0% | USDC/USDT |
-| 7 | [0x8f4f3abce1c65cd5207f480172da4b580b0f205a](https://etherscan.io/address/0x8f4f3abce1c65cd5207f480172da4b580b0f205a) | $4,933,256 | 18 | 13 | 0.0% | USDC/USDT |
-| 8 | [0xbee584df29c8223df7347ada7d4de76175efcccf](https://etherscan.io/address/0xbee584df29c8223df7347ada7d4de76175efcccf) | $4,580,650 | 74 | 65 | 0.0% | WETH/USDC |
-| 9 | [0xf09b089b00151bea92291209a876490e2924bc6c](https://etherscan.io/address/0xf09b089b00151bea92291209a876490e2924bc6c) | $3,981,985 | 3 | 2 | 100.0% | USDC/USDT |
-| 10 | [0x0b4923a701357fb4b33574e76b9be43ccb9bc4e3](https://bscscan.com/address/0x0b4923a701357fb4b33574e76b9be43ccb9bc4e3) | $3,547,660 | 5,809 | 3,907 | 0.0% | USDC/USDT |
+| 1 | [0x5d1c00b0c10d2a4cf4c0ecaf091ee6d4f4f70c4a](https://etherscan.io/address/0x5d1c00b0c10d2a4cf4c0ecaf091ee6d4f4f70c4a) | $11,825,032 | 76 | 66 | 0.0% | USDC/USDT |
+| 2 | [0xf6d7c5b12ad519b7dde5dd54b188066df80bc253](https://etherscan.io/address/0xf6d7c5b12ad519b7dde5dd54b188066df80bc253) | $10,520,223 | 60 | 25 | 0.0% | USDC/USDT |
+| 3 | [0x5c3593481cba011737e36ded62f1797c9f6afce1](https://etherscan.io/address/0x5c3593481cba011737e36ded62f1797c9f6afce1) | $6,273,730 | 135 | 107 | 71.9% | WETH/USDC |
+| 4 | [0xa1dc78095fa86d9ae2dc9207d4ddc670ec734361](https://etherscan.io/address/0xa1dc78095fa86d9ae2dc9207d4ddc670ec734361) | $5,464,769 | 92 | 83 | 0.0% | USDC/USDT |
+| 5 | [0x6d164ee84397bad84548975684b65b6f4db690a8](https://etherscan.io/address/0x6d164ee84397bad84548975684b65b6f4db690a8) | $4,808,009 | 146 | 74 | 0.0% | USDC/USDT |
+| 6 | [0x8693822376e8b4b99b7a34c765ba2ea090647f00](https://etherscan.io/address/0x8693822376e8b4b99b7a34c765ba2ea090647f00) | $4,661,709 | 96 | 58 | 0.0% | USDC/USDT |
+| 7 | [0x1d042c727d3f0b228a7438378e531773d1d8e353](https://etherscan.io/address/0x1d042c727d3f0b228a7438378e531773d1d8e353) | $3,989,079 | 116 | 103 | 0.0% | USDC/USDT |
+| 8 | [0xbee7c5fd94c72067d1dd447a4b7f4bc7bbf7ccce](https://etherscan.io/address/0xbee7c5fd94c72067d1dd447a4b7f4bc7bbf7ccce) | $3,340,345 | 68 | 56 | 0.0% | WETH/USDC |
+| 9 | [0xcdcbe87907218f51666a8ae2e7e729cf8f094a16](https://etherscan.io/address/0xcdcbe87907218f51666a8ae2e7e729cf8f094a16) | $3,337,341 | 6 | 6 | 100.0% | USDC/USDT |
+| 10 | [0xbee584df29c8223df7347ada7d4de76175efcccf](https://etherscan.io/address/0xbee584df29c8223df7347ada7d4de76175efcccf) | $3,301,832 | 71 | 64 | 0.0% | WETH/USDC |
 
 ## Interpretation
 
-The top-volume cohort contains 248 addresses and accounts for 74.70% of estimated 24-hour pool turnover. Its entry cutoff is $287,111, compared with median wallet volume of $84.
-Of 195,805 swaps, 195,805 have a USD estimate; 58,727 use current metadata prices rather than a stable-unit estimate.
+The top-volume cohort contains 227 addresses and accounts for 73.93% of estimated 24-hour pool turnover. Its entry cutoff is $244,294, compared with median wallet volume of $78.
+Of 178,715 swaps, 178,715 have a USD estimate; 57,320 use current metadata prices rather than a stable-unit estimate.
 Swaps and transaction counts are intentionally separate: multi-pool routes can inflate swap counts and sum turnover across several pools in one transaction. High volume alone does not establish profitability or identify an individual user.
 
 Trader analysis covers transaction senders in registered canonical-factory pools. LP analysis below separately identifies position owners. Neither measures profits or wash-trading-adjusted end-user notional. USD values are estimates, not historical execution prices.
@@ -38,32 +38,32 @@ All columns describe the same lifetime-volume-ranked addresses. Top 1% is nested
 
 | Metric | Top 1% | Top 5% | Top 10% |
 | --- | ---: | ---: | ---: |
-| Wallets | 4,932 | 24,656 | 49,311 |
-| Trading volume entry cutoff ≈ | $252,733 | $15,028 | $4,486 |
-| Lifetime volume total ≈ | $11,306,693,180 | $12,521,181,371 | $12,724,214,427 |
-| Volume in last 24h total ≈ | $351,345,566 | $382,894,345 | $387,082,795 |
-| Lifetime volume median ≈ | $518,964 | $50,705 | $15,028 |
+| Wallets | 4,950 | 24,750 | 49,500 |
+| Trading volume entry cutoff ≈ | $252,562 | $14,998 | $4,483 |
+| Lifetime volume total ≈ | $11,363,901,593 | $12,580,613,071 | $12,784,085,800 |
+| Volume in last 24h total ≈ | $262,867,904 | $287,435,321 | $291,142,569 |
+| Lifetime volume median ≈ | $519,892 | $50,644 | $14,998 |
 | Volume in last 24h median ≈ | $0 | $0 | $0 |
 | Swap transactions median | 239 | 17 | 10 |
 | Active UTC days median | 14 | 4 | 3 |
 | Pools created median | 0 | 0 | 0 |
-| Active LPs | 94 | 599 | 1066 |
+| Active LPs | 97 | 602 | 1066 |
 | Active liquidity median, all traders ≈ | $0 | $0 | $0 |
 | Lifetime deposits median, all traders ≈ | Unavailable | Unavailable | Unavailable |
-| Active liquidity median, active LPs only ≈ | $1,998 | $2,047 | $1,477 |
-| Lifetime deposits median, historical LPs only ≈ | $44,897 | $16,684 | $7,636 |
+| Active liquidity median, active LPs only ≈ | $2,074 | $2,165 | $1,480 |
+| Lifetime deposits median, historical LPs only ≈ | $44,485 | $16,693 | $7,623 |
 
 ## Liquidity providers
 
-Full LP history: complete. 7,611 historical owners; 4,631 owners with open shares; 4,627 positive, fully valued active portfolios.
-Known active liquidity: $27,299,616. Cumulative deposits: $318,965,891; withdrawals: $291,591,460. Both token legs use synced spot quotes; repeated capital counts again in flows.
+Full LP history: complete. 7,616 historical owners; 4,618 owners with open shares; 4,614 positive, fully valued active portfolios.
+Known active liquidity: $26,791,370. Cumulative deposits: $320,229,969; withdrawals: $293,406,478. Both token legs use synced spot quotes; repeated capital counts again in flows.
 4 active portfolios excluded from ranking; 0 pools failed valuation checks. Thresholds apply to positive, fully valued portfolios.
 
 | LP cohort | Active capital entry cutoff | Wallets including ties | Share of valued capital |
 | --- | ---: | ---: | ---: |
-| Top 1% | $97,311 | 47 | 60.64% |
-| Top 5% | $14,179 | 232 | 82.58% |
-| Top 10% | $4,941 | 463 | 89.76% |
+| Top 1% | $87,943 | 47 | 60.22% |
+| Top 5% | $14,417 | 231 | 82.12% |
+| Top 10% | $4,981 | 462 | 89.54% |
 
 ### Deposits of top traders
 
@@ -71,13 +71,13 @@ Groups are selected by lifetime swap volume. Medians describe LP participants in
 
 | Trader group | Trader volume entry | Ever LP / traders | Active LPs | Median active LP | Median cumulative deposits |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Top 1% | $252,733 | 192 / 4,932 | 94 | $1,998 | $44,897 |
-| Top 5% | $15,028 | 1,131 / 24,656 | 599 | $2,047 | $16,684 |
-| Top 10% | $4,486 | 1,941 / 49,311 | 1,066 | $1,477 | $7,636 |
+| Top 1% | $252,562 | 196 / 4,950 | 97 | $2,074 | $44,485 |
+| Top 5% | $14,998 | 1,133 / 24,750 | 602 | $2,165 | $16,693 |
+| Top 10% | $4,483 | 1,944 / 49,500 | 1,066 | $1,480 | $7,623 |
 
 ### LP snapshot verification
 
-248 pools verified against pinned contract storage; 2,025 pools reconstructed from complete LP and BinSwapped events.
-- Ethereum: block 26564494, 2026-12-05T14:12:23.000Z, hash 0xbc0db0a39e667de8133bffebe54e147655cd9bcdce77c97d36b02e7457697411.
-- BNB Chain: block 137586508, 2026-12-05T14:24:49.000Z, hash 0x67824c8aa3a12ba972f71932aecdc6cf1c38a2ea5e68d395646a18df2e74a174.
-- Robinhood: block 130717750, 2026-12-05T14:25:24.000Z, hash 0x554c9eb189d2bff49de8e68ab33f5d99885ae3704201de92e38907e7daf89f1f.
+248 pools verified against pinned contract storage; 2,041 pools reconstructed from complete LP and BinSwapped events.
+- Ethereum: block 26566869, 2026-12-05T22:08:35.000Z, hash 0x4efbc0d5cc3fd56930c7571bb11fc467b1a2e91283152bb6226ac44966c773f7.
+- BNB Chain: block 137649961, 2026-12-05T22:20:56.000Z, hash 0x83ffa82271c27a52bba9f57025de7ad9a9a08445865eaa75450e68f79b012391.
+- Robinhood: block 130991305, 2026-12-05T22:21:30.000Z, hash 0x36ec1e4d7bfb0398d03c5c57bfbb8c6147e519b2a03d556a01bf2545914934a1.
